@@ -1,3 +1,10 @@
 #Reading Group
 
 Some resources related to papers we are interested in.
+
+##Schedule
+
+Reading Group summaries and resources
+
+1. April 14, 2016 [Generative Adversarial Networks](https://github.com/Lab41/reading-group/blob/master/generative-adversarial)
+April 21, 2016
