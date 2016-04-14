@@ -6,6 +6,6 @@ Some resources related to papers we are interested in.
 
 Reading Group summaries and resources
 
-1. [[Skip-thought vectors]], Kiros et al. ([arXiv](http://arxiv.org/abs/1506.06726)) 
+1. [[Skip-thought vectors]], Kiros et al. ([arXiv](http://arxiv.org/abs/1506.06726))
 1. April 14, 2016 [[Generative Adversarial Networks|gans]] ([repo folder](https://github.com/Lab41/reading-group/blob/master/generative-adversarial); [arXiv](http://arxiv.org/abs/1406.2661))
 1. April 21, 2016 
