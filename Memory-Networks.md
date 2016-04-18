@@ -1,0 +1,1 @@
+An extension to Memory Networks is a paper presented at NIPS 2015 called End-to-End Memory Networks, https://papers.nips.cc/paper/5846-end-to-end-memory-networks.pdf.
