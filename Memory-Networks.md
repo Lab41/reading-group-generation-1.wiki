@@ -1,3 +1,3 @@
-An extension to Memory Networks is a paper presented at NIPS 2015 called [Weakly Supervised Memory Networks] (http://arxiv.org/pdf/1503.08895v2.pdf)
+An extension to Memory Networks is a paper presented at NIPS 2015 called [Weakly Supervised Memory Networks] (http://arxiv.org/pdf/1503.08895v2.pdf), and from Stanford's Richard Socher [Dynamic Memory Networks](http://arxiv.org/pdf/1506.07285v5.pdf)
 
 [Here](https://www.youtube.com/watch?v=jCGplSKrl2Y) is a video by Nando de Freitas that touches on Memory Networks and how it is optimized
