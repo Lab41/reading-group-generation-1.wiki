@@ -2,5 +2,5 @@ An extension to Memory Networks is a paper presented at NIPS 2015 called [Weakly
 
 [Here](https://www.youtube.com/watch?v=jCGplSKrl2Y) is a video by Nando de Freitas that touches on Memory Networks and how it is optimized
 
-[Slides](https://cs224d.stanford.edu/lectures/CS224d-Lecture12.pdf) from a guest lecture by the author at Stanford
+[Slides](https://cs224d.stanford.edu/lectures/CS224d-Lecture12.pdf) by the author as a guest lecturer at Stanford
 
