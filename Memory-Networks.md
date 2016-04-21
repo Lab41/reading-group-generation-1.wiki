@@ -4,3 +4,4 @@ An extension to Memory Networks is a paper presented at NIPS 2015 called [Weakly
 
 [Slides](https://cs224d.stanford.edu/lectures/CS224d-Lecture12.pdf) by the author as a guest lecturer at Stanford
 
+[Python code](https://github.com/vinhkhuc/MemN2N-babi-python) along with a cool demo
