@@ -1,4 +1,4 @@
-We have heard that xGBoost is often able to have the best performance for many ML tasks in different Kaggle challenges.  So we wanted to check it out.  
+We have heard that Extreme Gradient Boosting - xGBoost is often able to have the best performance for many ML tasks in different Kaggle challenges.  So we wanted to check it out.  
 
 Tianqi Chen seems to be one of the main architects behind the method with the 2016 [paper](http://arxiv.org/pdf/1603.02754v1.pdf), and 2014 [slides](http://homes.cs.washington.edu/~tqchen/pdf/BoostedTree.pdf).
 
