@@ -1,1 +1,1 @@
-[Here](https://github.com/songhan/SqueezeNet-Deep-Compression) is the authors Python code
+[Here](https://github.com/songhan/Deep-Compression-AlexNet) is the author's Python code for compressing the AlexNet.
