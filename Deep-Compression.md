@@ -1,0 +1,1 @@
+[Here](https://github.com/songhan/SqueezeNet-Deep-Compression) is the authors Python code
